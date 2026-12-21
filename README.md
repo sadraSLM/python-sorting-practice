@@ -17,8 +17,17 @@ then sorts the records from highest to lowest score.
 
 ## How to run
 
-Run main.py using Python.
+Make sure Python 3 is installed, then run:
 
+    python main.py
+
+## Example output
+
+    Students sorted by score:
+    Sara 19
+    Mina 18
+    Ali 17
+    Reza 15
 ## Purpose
 
 This exercise helped me understand how a function
